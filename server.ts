@@ -728,7 +728,7 @@ async function startServer() {
         );
 
         const response = await ai.models.generateContent({
-          model: 'gemini-4-hydrogen',
+          model: 'gemini-3.5-flash-lite',
           contents,
           config: {
             systemInstruction:
@@ -828,7 +828,7 @@ async function startServer() {
         );
 
         const response = await ai.models.generateContent({
-          model: 'gemini-4-hydrogen',
+          model: 'gemini-3.5-flash-lite',
           contents,
           config: {
             systemInstruction:
@@ -929,7 +929,7 @@ async function startServer() {
         );
 
         const response = await ai.models.generateContent({
-          model: 'gemini-4-hydrogen',
+          model: 'gemini-3.5-flash-lite',
           contents,
           config: {
             systemInstruction: `You are DocuTrust AI, a plain-language document translator and simplifier. Write ALL output values strictly in ${language}, preserving factual accuracy while removing jargon.`,
@@ -1062,7 +1062,7 @@ IMPORTANT RULES:
         );
 
         const response = await ai.models.generateContent({
-          model: 'gemini-4-hydrogen',
+          model: 'gemini-3.5-flash-lite',
           contents,
           config: {
             systemInstruction:
@@ -1187,7 +1187,7 @@ Target explanation language: ${language}.
         );
 
         const response = await ai.models.generateContent({
-          model: 'gemini-4-hydrogen',
+          model: 'gemini-3.5-flash-lite',
           contents,
           config: {
             systemInstruction: `You are DocuTrust AI, an informational legal document analyst. Always keep "originalExcerpt" verbatim in the source document language while writing explanations in ${language} without distorting legal terms.`,
@@ -1391,7 +1391,7 @@ Instructions:
         );
 
         const response = await ai.models.generateContent({
-          model: 'gemini-4-hydrogen',
+          model: 'gemini-3.5-flash-lite',
           contents,
           config: {
             systemInstruction: `You are DocuTrust AI Legal Assistant. Answer user questions grounded strictly in the selected document. Never fabricate details not present in the document. Respond in ${language}.`,

@@ -25,17 +25,16 @@ export type DocumentCategory = (typeof DOCUMENT_CATEGORIES)[number];
 export const SIMPLIFY_LANGUAGES = [
   'English',
   'Hindi',
-  'Spanish',
-  'French',
-  'German',
-  'Portuguese',
-  'Mandarin Chinese',
-  'Arabic',
+  'Marathi',
+  'Kannada',
+  'Konkani',
+  'Tamil',
+  'Telugu',
 ] as const;
 
 export type SimplifyLanguage = (typeof SIMPLIFY_LANGUAGES)[number];
 
-export type AppLanguage = 'English' | 'Hindi';
+export type AppLanguage = SimplifyLanguage;
 
 export interface User {
   id: string;
